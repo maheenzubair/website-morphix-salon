@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Morphix Salon or request an appointment.">
+  <title>Contact &amp; Appointments | Morphix Salon</title>
+  <style>
+    :root {
+      --burgundy: #3b0718; --burgundy-dark: #270d13; --brown: #3b261c;
+      --brown-light: #4a3023; --gold: #d6a52d; --gold-soft: #a98545;
+      --cream: #f3e8dc; --muted: #c9b9ad;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0;
+    color: var(--cream);
+
+    background:
+        linear-gradient(rgba(39, 13, 19, 0.85),
+                        rgba(39, 13, 19, 0.85)),
+        url("bgc.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+    .brand-logo {
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo img {
+      height: 64px;
+      width: auto;
+      display: block;
+    }
+
+    a { color: inherit; }
+    header {
+      background-color: #3B0E18;
+      border-bottom: 2px solid #573D24;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #9F7E5C;
+      font-size: 14px;
+      font-weight: 500;
+      padding-bottom: 3px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.3s ease, border-color 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #D89A1C;
+      border-bottom-color: #D89A1C;
+    }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
+    .page-heading { text-align: center; margin-bottom: 48px; }
+    h1 { color: var(--gold); font-size: clamp(36px, 5vw, 48px); margin: 0 0 12px; }
+    .heading-line { width: 76px; height: 2px; background: var(--gold-soft); margin: 0 auto 17px; }
+    .page-heading p { color: var(--muted); margin: 0; }
+    .content-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; align-items: stretch; }
+    .panel { background: var(--brown); border: 1px solid rgba(214,165,45,.3); border-radius: 16px; padding: 28px; box-shadow: 0 8px 22px rgba(0,0,0,.18); }
+    .panel h2 { color: var(--gold); font-size: 29px; margin: 0 0 8px; }
+    .panel-intro { color: var(--muted); margin: 0 0 22px; }
+    .contact-item { padding: 14px 0; border-bottom: 1px solid rgba(214,165,45,.18); }
+    .contact-item:last-child { border-bottom: 0; }
+    .contact-item strong { display: block; color: var(--gold); margin-bottom: 3px; }
+    .contact-item a { color: var(--cream); text-decoration: none; }
+    .contact-item a:hover { color: var(--gold); }
+    .small-note { color: var(--muted); font-size: 13px; margin-top: 18px; }
+    form { display: grid; gap: 13px; }
+    label { display: block; color: var(--cream); font-size: 14px; margin-bottom: 5px; }
+    input, select, textarea {
+      width: 100%; padding: 12px 13px; border: 1px solid rgba(214,165,45,.35);
+      border-radius: 8px; background: #2b1b16; color: var(--cream); font: inherit;
+    }
+    input:focus, select:focus, textarea:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+    input::placeholder, textarea::placeholder { color: #a9978b; }
+    textarea { min-height: 95px; resize: vertical; }
+    .btn {
+      display: inline-block; border: 1px solid var(--gold); border-radius: 30px;
+      padding: 12px 24px; background: var(--burgundy); color: var(--gold);
+      font-size: 15px; cursor: pointer; text-decoration: none; text-align: center;
+      transition: background .2s, color .2s;
+    }
+    .btn:hover { background: var(--gold); color: var(--burgundy-dark); }
+    .form-help { color: var(--muted); font-size: 13px; margin: 0; }
+    .bottom-message { margin-top: 28px; text-align: center; color: var(--muted); }
+    .bottom-message a { color: var(--gold); }
+    .site-footer { text-align: center; padding: 24px 5%; background: var(--burgundy); border-top: 1px solid rgba(214,165,45,.35); color: var(--muted); }
+    .site-footer strong { color: var(--gold); font-family: Georgia, serif; }
+    @media (max-width: 800px) {
+      .site-header { justify-content: center; }
+      .nav { justify-content: center; gap: 13px 20px; }
+      .content-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      main { width: 92%; padding-top: 42px; }
+      .panel { padding: 22px; }
+      .nav a { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="web.html" class="brand-logo">
+      <img src="logo.site.jpeg" alt="Morphix Salon Logo">
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="web.html">Home</a>
+      <a href="about.us.html">About Us</a>
+      <a href="men-services.html">Men’s Services</a>
+      <a href="women-services.html">Women’s Services</a>
+      <a href="gllery.html">Gallery</a>
+      <a href="cntct.html" class="active" aria-current="page">Contact &amp; Appointments</a>
+    </nav>
+  </header>
+  <main>
+    <div class="page-heading">
+      <h1>Contact &amp; Appointments</h1>
+      <div class="heading-line"></div>
+      <p>Have a question, suggestion, or concern? We would be happy to hear from you.</p>
+    </div>
+
+    <div class="content-grid">
+      <section class="panel" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Get in Touch</h2>
+        <p class="panel-intro">Contact our team for service details, feedback, complaints, or any other questions about Morphix Salon.</p>
+
+        <div class="contact-item">
+          <strong>Call Us</strong>
+          <a href="tel:+923XXXXXXXXX">+92 3XX XXXXXXX</a>
+        </div>
+        <div class="contact-item">
+          <strong>WhatsApp</strong>
+          <a href="https://wa.me/923217245854" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+        </div>
+        <div class="contact-item">
+          <strong>Email</strong>
+          <a href="mailto:info@morphixsalon.com">info@morphixsalon.com</a>
+        </div>
+        <div class="contact-item">
+          <strong>Visit Us</strong>
+          <span>DHA Phase 2 Central Park.</span>
+        </div>
+        <p class="small-note">If you have an issue with a service, please contact us and explain what happened. Our team will try its best to help.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="appointment-heading">
+     <h2 id="appointment-heading">Book an Appointment</h2>
+        <p class="panel-intro">Fill in the details below. When you submit, WhatsApp will open with your appointment request ready to send.</p>
+
+        <form id="appointmentForm">
+          <div>
+            <label for="fullName">Your Name</label>
+            <input id="fullName" name="fullName" type="text" placeholder="Enter your name" required>
+          </div>
+          <div>
+            <label for="phone">Your Phone Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="03XX XXXXXXX" required>
+          </div>
+          <div>
+            <label for="service">Service</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option>Men's haircut and grooming</option>
+              <option>Women's haircut and styling</option>
+              <option>Makeup</option>
+              <option>Hair treatment</option>
+              <option>Facial and beauty care</option>
+              <option>Other service</option>
+            </select>
+          </div>
+          <div>
+            <label for="date">Preferred Date</label>
+            <input id="date" name="date" type="date" required>
+          </div>
+          <div>
+            <label for="time">Preferred Time</label>
+            <input id="time" name="time" type="time" required>
+          </div>
+          <div>
+            <label for="message">Extra Details (Optional)</label>
+            <textarea id="message" name="message" placeholder="Write any extra request here..."></textarea>
+          </div>
+          <button class="btn" type="submit">Send Appointment Request</button>
+          <p class="form-help">Your appointment is not confirmed until our team replies to you.</p>
+        </form>
+      </section>
+    </div>
+
+    <p class="bottom-message">Prefer to call? Use the phone number above and speak directly with our team.</p>
+  </main>
+
+  <footer class="site-footer">
+    <strong>Morphix Salon</strong><br>
+    Thank you for choosing us. We look forward to welcoming you.
+  </footer>
+
+  <script>
+
+
+    const WHATSAPP_NUMBER = "923XXXXXXXXX";
+
+    const dateInput = document.getElementById("date");
+    const today = new Date();
+    const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
+      .toISOString().split("T")[0];
+    dateInput.min = localToday;
+
+    document.getElementById("appointmentForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      if (WHATSAPP_NUMBER.includes("X")) {
+        alert("Please add your salon's real WhatsApp number in contact.html before using the appointment form.");
+        return;
+      }
+      const name = document.getElementById("fullName").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const service = document.getElementById("service").value;
+      const date = document.getElementById("date").value;
+      const time = document.getElementById("time").value;
+      const message = document.getElementById("message").value.trim();
+
+      const text = [
+        "Hello Morphix Salon! I would like to request an appointment.",
+        "",
+        "Name: " + name,
+        "Phone: " + phone,
+        "Service: " + service,
+        "Preferred date: " + date,
+        "Preferred time: " + time,
+        message ? "Extra details: " + message : ""
+      ].filter(Boolean).join("\n");
+
+      const whatsappURL = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
+      window.open(whatsappURL, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>

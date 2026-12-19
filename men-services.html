@@ -1,0 +1,473 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men’s Services — Morphix Salon</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg-brown:#271713;
+      --maroon-deep:#3B0E18;
+      --maroon-accent:#4D1519;
+      --bronze-surface:#3A2518;
+      --bronze-border:#573D24;
+      --camel-gold:#9F7E5C;
+      --logo-gold:#D89A1C;
+      --text-body:#DFD3C7;
+      --white:#F4EFEA
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box}
+
+    body{
+      background-color:var(--bg-brown);
+      color:var(--text-body);
+      font-family:'Plus Jakarta Sans',sans-serif;
+      line-height:1.6
+    }
+
+    h1,h2,h3,.brand-logo{
+      font-family:'Cormorant Garamond',serif;
+      color:var(--logo-gold)
+    }
+
+    /* Header */
+header {
+  background-color: var(--maroon-deep);
+  border-bottom: 2px solid var(--bronze-border);
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand-logo {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-logo img {
+  height: 64px;
+  width: auto;
+  display: block;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--camel-gold);
+  font-size: 14px;
+  font-weight: 500;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--logo-gold);
+  border-bottom-color: var(--logo-gold);
+}
+    .trust-strip{
+      background-color:var(--bronze-surface);
+      border-bottom:1px solid var(--bronze-border);
+      padding:11px 20px;
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:40px;
+      font-size:14px;
+      font-weight:600;
+      color:var(--logo-gold);
+      letter-spacing:1px
+    }
+
+    .trust-item{
+      display:flex;
+      align-items:center;
+      gap:8px
+    }
+
+    .trust-icon{
+      color:var(--camel-gold);
+      font-size:16px
+    }
+
+    .btn{
+      display:inline-block;
+      background-color:var(--maroon-accent);
+      color:var(--logo-gold);
+      border:1.5px solid var(--camel-gold);
+      text-decoration:none;
+      padding:13px 29px;
+      border-radius:50px;
+      font-size:15px;
+      font-weight:500;
+      letter-spacing:.5px;
+      transition:background-color .3s ease,color .3s ease
+    }
+
+    .btn:hover{
+      background-color:var(--camel-gold);
+      color:var(--bg-brown)
+    }
+
+    .section{
+      max-width:1240px;
+      margin:0 auto;
+      padding:55px 6%
+    }
+
+    .section-header{
+      text-align:center;
+      margin-bottom:50px
+    }
+
+    .section-header h2{
+      font-size:30px;
+      margin-bottom:3px
+    }
+
+    .section-line{
+      width:60px;
+      height:2px;
+      background-color:var(--camel-gold);
+      margin:10px auto 0
+    }
+
+    .page-banner{
+      background-image:linear-gradient(rgba(39,23,19,.78),rgba(59,14,24,.85)),url('bg2.jpg');
+      background-size:cover;
+      background-position:center;
+      text-align:center;
+      padding:80px 6%
+    }
+
+    .tag{
+      display:inline-block;
+      color:var(--camel-gold);
+      font-size:13px;
+      font-weight:600;
+      text-transform:uppercase;
+      letter-spacing:3px;
+      margin-bottom:13px
+    }
+
+    .page-banner h1{
+      font-size:42px;
+      line-height:1.1;
+      margin-bottom:10px
+    }
+
+    .page-banner p{
+      max-width:620px;
+      margin:0 auto;
+      font-size:17px
+    }
+
+    .story-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      align-items:center;
+      gap:50px
+    }
+
+    .story-arch{
+      background-color:var(--bronze-surface);
+      border-radius:210px 210px 20px 20px;
+      padding:12px;
+      width:100%;
+      max-width:400px;
+      margin:0 auto;
+      box-shadow:10px 10px 0 var(--bronze-border)
+    }
+
+    .story-arch img{
+      width:100%;
+      height:460px;
+      object-fit:cover;
+      border-radius:200px 200px 14px 14px;
+      display:block
+    }
+
+    .story-content h2{
+      font-size:40px;
+      margin-bottom:16px;
+      line-height:1.15
+    }
+
+    .story-content p{
+      margin-bottom:18px;
+      font-size:17px
+    }
+
+    .grid-3{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:35px
+    }
+
+    .card{
+      background-color:var(--bronze-surface);
+      border:1.5px solid var(--bronze-border);
+      border-radius:18px;
+      text-align:center;
+      overflow:hidden
+    }
+
+    .value-card{
+      padding:30px
+    }
+
+    /* Images replacing the star icons */
+
+    .value-image{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+      border-radius:12px;
+      display:block;
+      margin-bottom:16px
+    }
+
+    .value-card h3{
+      font-size:29px;
+      margin-bottom:10px
+    }
+
+    .card p{
+      font-size:15px
+    }
+
+    .service-list{
+      list-style:none;
+      margin-top:16px;
+      padding-top:16px;
+      border-top:1px solid var(--bronze-border);
+      font-size:15px
+    }
+
+    .service-list li{
+      padding:4px 0
+    }
+
+    .service-list li::before{
+      content:"✦";
+      color:var(--camel-gold);
+      margin-right:8px;
+      font-size:12px
+    }
+
+    .contact-strip{
+      background-color:var(--bronze-surface);
+      border-top:1.5px solid var(--bronze-border);
+      border-bottom:1.5px solid var(--bronze-border);
+      padding:40px 6%;
+      margin-top:32px
+    }
+
+    .contact-strip-inner{
+      max-width:1240px;
+      margin:0 auto;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:space-between;
+      align-items:center;
+      gap:24px
+    }
+
+    .strip-info h3{
+      font-size:22px;
+      margin-bottom:3px
+    }
+
+    .strip-info p{
+      font-size:15px;
+      color:var(--text-body)
+    }
+
+    footer{
+      background-color:var(--maroon-deep);
+      text-align:center;
+      padding:32px 6%;
+      font-size:15px;
+      color:var(--camel-gold)
+    }
+
+    footer img{
+      height:58px;
+      margin-bottom:10px
+    }
+
+    @media (max-width:880px){
+      .story-grid,.grid-3{
+        grid-template-columns:1fr
+      }
+
+      .story-content{
+        text-align:center
+      }
+
+      .page-banner h1{
+        font-size:38px
+      }
+
+      header{
+        flex-direction:column;
+        gap:8px
+      }
+
+      nav{
+        justify-content:center
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a href="web.html" class="brand-logo">
+      <img src="logo.site.jpeg" alt="Morphix Salon Logo">
+    </a>
+
+    <nav>
+      <a href="web.html">Home</a>
+      <a href="about.us.html">About Us</a>
+      <a href="men-services.html" class="active">Men’s Services</a>
+      <a href="women-services.html">Women’s Services</a>
+      <a href="gllery.html">Gallery</a>
+      <a href="cntct.html">Contact &amp; Appointments</a>
+    </nav>
+  </header>
+
+  <div class="trust-strip">
+    <div class="trust-item"><span class="trust-icon">✦</span> Friendly Team</div>
+    <div class="trust-item"><span class="trust-icon">✦</span> Strict Hygiene</div>
+    <div class="trust-item"><span class="trust-icon">✦</span> Professional Unisex Care</div>
+  </div>
+
+  <section class="page-banner">
+    <span class="tag">Grooming for Men</span>
+    <h1>Men’s Services</h1>
+    <p>Haircuts, beard grooming, skin treatments, and relaxation packages in a calm, clean setting.</p>
+  </section>
+
+  <section class="section">
+    <div class="story-grid">
+
+      <div class="story-arch">
+        <img src="leo.jpg" alt="Men’s grooming at Morphix Salon">
+      </div>
+
+      <div class="story-content">
+        <h2>Sharp Looks, Unhurried Care</h2>
+        <p>Every visit starts with a short consultation, so your cut, beard shape, and skin care match your style and routine.</p>
+        <p>Our team works with sterilized tools and fresh towels for each guest, from a quick trim to a full relaxation package.</p>
+        <a href="cntct.html" class="btn">Book an Appointment</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+
+    <div class="section-header">
+      <h2>Men’s Services</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="grid-3">
+
+      <!-- Haircuts -->
+      <div class="card value-card">
+        <img src="haircuts.jpg" alt="Men's Haircut" class="value-image">
+        <h3>Haircuts</h3>
+        <p>Precision cuts and styling tailored to your hair type and face shape.</p>
+        <ul class="service-list">
+          <li>Classic and modern haircuts</li>
+          <li>Fades and tapers</li>
+          <li>Hair wash and styling</li>
+          <li>Kids’ haircuts</li>
+        </ul>
+      </div>
+
+      <!-- Beard Grooming -->
+      <div class="card value-card">
+        <img src="beard.jpg" alt="Beard Grooming" class="value-image">
+        <h3>Beard Grooming</h3>
+        <p>Clean lines and a well-kept finish, from light shaping to a full shave.</p>
+        <ul class="service-list">
+          <li>Beard trim and shaping</li>
+          <li>Classic razor shave</li>
+          <li>Moustache and line-up</li>
+          <li>Hot towel finish</li>
+        </ul>
+      </div>
+
+      <!-- Skin Treatments -->
+      <div class="card value-card">
+        <img src="mens-facial.jpg" alt="Men's Skin Treatment" class="value-image">
+        <h3>Skin Treatments</h3>
+        <p>Facials that cleanse, refresh, and look after men’s skin.</p>
+        <ul class="service-list">
+          <li>Deep-cleansing facial</li>
+          <li>Exfoliation and glow facial</li>
+          <li>De-tan treatment</li>
+          <li>Blackhead and pore care</li>
+        </ul>
+      </div>
+
+      <!-- Relaxation Packages -->
+      <div class="card value-card">
+        <img src="mens-spa.jpg" alt="Men's Spa Treatment" class="value-image">
+        <h3>Relaxation Packages</h3>
+        <p>Time to switch off, with grooming and care combined in one visit.</p>
+        <ul class="service-list">
+          <li>Head and shoulder massage</li>
+          <li>Hair spa treatment</li>
+          <li>Cut, shave and facial combo</li>
+          <li>Groom-to-be package</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="contact-strip">
+    <div class="contact-strip-inner">
+
+      <div class="strip-info">
+        <h3>Ready to Book?</h3>
+        <p>Choose your time with our team. Mon – Sat: 10:00 AM – 8:00 PM • Sun: 11:00 AM – 6:00 PM</p>
+      </div>
+
+      <a href="cntct.html" class="btn">Contact &amp; Appointments</a>
+
+    </div>
+  </div>
+
+  <footer>
+    <img src="logo.site.jpeg" alt="Morphix Salon Logo">
+    <p>&bull; 123 Morphix Avenue, DHA Phase 2 Central Park &bull; +92 321 1234567 &bull; info@morphixsalon.com &bull; &copy; 2026 Morphix Salon</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Morphix Salon gallery, salon interior, and before-and-after transformations.">
+  <title>Gallery | Morphix Salon</title>
+  <style>
+    :root {
+      --burgundy: #3b0718;
+      --burgundy-dark: #270d13;
+      --brown: #3b261c;
+      --brown-light: #4a3023;
+      --gold: #d6a52d;
+      --gold-soft: #a98545;
+      --cream: #f3e8dc;
+      --muted: #c9b9ad;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+    color: var(--cream);
+
+    background:
+        linear-gradient(rgba(39, 13, 19, 0.85),
+                        rgba(39, 13, 19, 0.85)),
+        url("bg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+    a { color: inherit; }
+   header {
+      background-color: #3B0E18;
+      border-bottom: 2px solid #573D24;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .brand-logo {
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-logo img {
+      height: 64px;
+      width: auto;
+      display: block;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #9F7E5C;
+      font-size: 14px;
+      font-weight: 500;
+      padding-bottom: 3px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.3s ease, border-color 0.3s ease;
+    }
+    nav a:hover,
+    nav a.active {
+      color: #D89A1C;
+      border-bottom-color: #D89A1C;
+    }
+    main { width: min(1200px, 90%); margin: auto; padding: 64px 0 80px; }
+    .page-heading { text-align: center; margin-bottom: 56px; }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
+    h1 { color: var(--gold); font-size: clamp(36px, 5vw, 48px); margin: 0 0 12px; }
+    .heading-line { width: 76px; height: 2px; background: var(--gold-soft); margin: 0 auto 17px; }
+    .page-heading p { color: var(--muted); margin: 0; }
+    .gallery-section { margin: 0 0 64px; }
+    .section-heading { text-align: center; margin-bottom: 25px; }
+    .section-heading h2 { color: var(--gold); font-size: 30px; margin: 0 0 5px; }
+    .section-heading p { color: var(--muted); margin: 0; }
+    .photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .photo-card {
+      overflow: hidden; background: var(--brown); border: 1px solid rgba(214,165,45,.28);
+      border-radius: 15px; box-shadow: 0 8px 22px rgba(0,0,0,.18);
+    }
+    .photo-card img { display: block; width: 100%; height: 230px; object-fit: cover; background: #604332; color: var(--cream); }
+    .photo-card figcaption { padding: 12px 15px; color: var(--muted); font-size: 14px; }
+    .comparison-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .comparison-card { background: var(--brown); border: 1px solid rgba(214,165,45,.28); border-radius: 15px; padding: 15px; }
+    .comparison-card h3 { color: var(--gold); margin: 0 0 12px; font-size: 20px; }
+    .before-after { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .before-after figure { margin: 0; min-width: 0; }
+    .before-after img { width: 100%; height: 210px; display: block; object-fit: cover; background: #604332; border-radius: 9px; color: var(--cream); }
+    .before-after figcaption { text-align: center; color: var(--muted); font-size: 13px; padding-top: 7px; }
+    .site-footer { text-align: center; padding: 24px 5%; background: var(--burgundy); border-top: 1px solid rgba(214,165,45,.35); color: var(--muted); }
+    .site-footer strong { color: var(--gold); font-family: Georgia, serif; }
+    @media (max-width: 800px) {
+      .site-header { justify-content: center; }
+      .nav { justify-content: center; gap: 13px 20px; }
+      .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      main { width: 92%; padding-top: 42px; }
+      .photo-grid, .comparison-grid { grid-template-columns: 1fr; }
+      .photo-card img { height: 240px; }
+      .before-after img { height: 190px; }
+      .nav a { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+ <header>
+    <a href="web.html" class="brand-logo">
+      <img src="logo.site.jpeg" alt="Morphix Salon Logo">
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="web.html">Home</a>
+      <a href="about.us.html">About Us</a>
+      <a href="men-services.html">Men’s Services</a>
+      <a href="women-services.html">Women’s Services</a>
+      <a href="gllery.html" class="active" aria-current="page">Gallery</a>
+      <a href="cntct.html">Contact &amp; Appointments</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-heading">
+      <h1>Our Gallery</h1>
+      <div class="heading-line"></div>
+      <p>A look inside our salon and the transformations made by our team.</p>
+    </div>
+
+    <section class="gallery-section" aria-labelledby="salon-heading">
+      <div class="section-heading">
+        <h2 id="salon-heading">Inside Our Salon</h2>
+        <p>Take a look at our space, setup, and comfortable environment.</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <img src="images.jpeg" alt="Interior view of Morphix Salon">
+          <figcaption>Our salon interior</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="images2.jpeg" alt="Styling stations at Morphix Salon">
+          <figcaption>Hair styling area</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="images3.jpeg" alt="Waiting and reception area at Morphix Salon">
+          <figcaption>Reception and waiting area</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="women-heading">
+      <div class="section-heading">
+        <h2 id="women-heading">Women's Before &amp; After</h2>
+        <p>Some examples of our makeup, hairstyling, and beauty work.</p>
+      </div>
+      <div class="comparison-grid">
+        <article class="comparison-card">
+          <h3>Makeup Transformation</h3>
+          <div class="before-after">
+            <figure><img src="before makeup.jpeg" alt="Women's makeup look before salon service"><figcaption>Before</figcaption></figure>
+            <figure><img src="after makeup.jpeg" alt="Women's makeup look after salon service"><figcaption>After</figcaption></figure>
+          </div>
+        </article>
+        <article class="comparison-card">
+          <h3>Hair &amp; Beauty Look</h3>
+          <div class="before-after">
+            <figure><img src="before care.jpeg" alt="Women's hairstyle before salon service"><figcaption>Before</figcaption></figure>
+            <figure><img src="after care.jpeg" alt="Women's hairstyle after salon service"><figcaption>After</figcaption></figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="men-heading">
+      <div class="section-heading">
+        <h2 id="men-heading">Men's Before &amp; After</h2>
+        <p>Fresh haircuts, beard grooming, and clean new looks.</p>
+      </div>
+      <div class="comparison-grid">
+        <article class="comparison-card">
+          <h3>Haircut Transformation</h3>
+          <div class="before-after">
+            <figure><img src="before look.jpeg" alt="Men's haircut before salon service"><figcaption>Before</figcaption></figure>
+            <figure><img src="after look.jpeg" alt="Men's haircut after salon service"><figcaption>After</figcaption></figure>
+          </div>
+        </article>
+        <article class="comparison-card">
+          <h3>Hair &amp; Beard Grooming</h3>
+          <div class="before-after">
+            <figure><img src="before cut.jpeg" alt="Men's hair and beard before grooming"><figcaption>Before</figcaption></figure>
+            <figure><img src="after cut.jpeg" alt="Men's hair and beard after grooming"><figcaption>After</figcaption></figure>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>Morphix Salon</strong><br>
+    Style, confidence, and care in every visit.
+  </footer>
+</body>
+</html>
